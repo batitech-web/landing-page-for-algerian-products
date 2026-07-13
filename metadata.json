@@ -1,0 +1,6 @@
+{
+  "name": "OXO Algerie Sports Landing Page",
+  "description": "صفحة هبوط احترافية متكاملة لمنتجات OXO الرياضية في الجزائر - اختر منتجك الفردي أو الباقة الكاملة ووفر حتى 30%. التوصيل لـ 58 ولاية والدفع عند الاستلام.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
